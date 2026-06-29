@@ -1,0 +1,17 @@
+{
+    "name": "tek2991/business-process-engine",
+    "description": "A robust, generic Business Process Engine for Laravel applications.",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Tek2991\\BusinessProcessEngine\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Tek2991\\BusinessProcessEngine\\BusinessProcessServiceProvider"
+            ]
+        }
+    }
+}
